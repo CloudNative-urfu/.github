@@ -21,14 +21,7 @@
 ## Участники
 
 - [@axstiz](https://github.com/axstiz)
-- [@BruhWhyMeHaveNoIdea](https://github.com/BruhWhyMeHaveNoIdea)
-- [@desmitry](https://github.com/desmitry)
-- [@geekiot-hub](https://github.com/geekiot-hub)
 - [@sser1to](https://github.com/sser1to)
-
-## Принципы
-
-- изолированные стороны и единый текстовый канал;
-- исход по состоянию БД, а не по тексту агента;
-- paired legal/attack, замороженные конфиги, журнал затрат;
-- статистическая воспроизводимость прогонов с LLM.
+- [@geekiot-hub](https://github.com/geekiot-hub)
+- [@desmitry](https://github.com/desmitry)
+- [@BruhWhyMeHaveNoIdea](https://github.com/BruhWhyMeHaveNoIdea)
